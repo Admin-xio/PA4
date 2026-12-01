@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dulce Locura</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            color: #212529;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex: 1;
+        }
+        .historia-img {
+            height: 230px;
+            object-fit: cover;
+            width: 100%;
+        }
+        .team-img {
+            width: 130px;
+            height: 130px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom py-2">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold d-flex align-items-center fs-6" href="index.html">
+                <i class="fa-solid fa-mug-hot"></i>  Dulce Locura
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 small">
+                    <li class="nav-item">
+                        <a class="nav-link text-muted" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-semibold" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-muted" href="contacto.html">Contactos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="container my-5">
+        <section class="text-center mb-4">
+            <h2 class="fw-bold text-uppercase mb-1">SOBRE NOSOTROS</h2>
+            <p class="text-muted small">Combinamos el aroma del buen café con la magia de la repostería artesanal en un espacio cálido.</p>
+        </section>
+        <section class="row justify-content-center mb-5">
+            <div class="col-lg-10">
+                <div class="card border shadow-sm bg-white p-3 p-md-4">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-md-6">
+                            <div class="row g-2">
+                                <div class="col-6">
+                                    <img src="img/caffe2.jpg" class="rounded historia-img" alt="caffe2">
+                                </div>
+                                <div class="col-6">
+                                    <img src="img/capuccino.jpg" class="rounded historia-img" alt="capuccino">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <h5 class="fw-bold mb-2">Nuestra Historia</h5>
+                            <p class="text-muted small mb-2">
+                                Nacimos con la ilusión de unir dos grandes pasiones: el café de especialidad y los postres hechos en casa, cuidando cada detalle desde el origen hasta tu mesa.
+                            </p>
+                            <p class="text-muted fst-italic small mb-3">
+                                “Un buen café y un postre artesanal no solo endulzan el día, también crean momentos inolvidables.”
+                            </p>
+                            <a href="contacto.html" class="btn btn-primary btn-sm px-3">
+                                <i class="bi bi-geo-alt-fill me-1"></i> Visítanos
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="mb-5">
+            <h4 class="text-center fw-bold text-uppercase mb-4">NUESTROS PILARES</h4>
+            <div class="row g-4">               
+                <div class="col-md-4">
+                    <div class="card h-100 border shadow-sm bg-white text-center p-4">
+                        <div class="mb-2">
+                            <i class="fa-solid fa-circle-check text-success fs-4"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Calidad en cada bocado</h6>
+                        <p class="text-muted small mb-0">Postres horneados al día y café de especialidad en cada taza.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border shadow-sm bg-white text-center p-4">
+                        <div class="mb-2">
+                            <i class="fa-solid fa-user-group text-primary fs-3"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Origen y Sabor</h6>
+                        <p class="text-muted small mb-0">Trato directo con agricultores de café y proveedores de cacao fino.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border shadow-sm bg-white text-center p-4">
+                        <div class="mb-2">
+                            <i class="fa-solid fa-heart text-danger fs-3"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Momentos Dulces</h6>
+                        <p class="text-muted small mb-0">El lugar ideal para compartir una buena charla acompañada de algo rico.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="mb-4">
+            <h4 class="text-center fw-bold text-uppercase mb-4">NUESTRO EQUIPO</h4>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5">
+                    <div class="card h-100 border shadow-sm bg-white text-center p-4">
+                        <img src="img/chica.jpg" class="rounded-circle mx-auto mb-3 team-img" alt="chica">
+                        <h6 class="fw-bold mb-1">Daniela Rojas</h6>
+                        <p class="text-muted small mb-0">Chef pastelera y diseñadora de postres.</p>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="card h-100 border shadow-sm bg-white text-center p-4">
+                        <img src="img/chico.jpg" class="rounded-circle mx-auto mb-3 team-img" alt="chico">
+                        <h6 class="fw-bold mb-1"> Victor Rodriguez</h6>
+                        <p class="text-muted small mb-0">Especialista en barismo y extracción de café.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer class="bg-dark text-secondary py-3 mt-auto text-center small">
+        <div class="container">
+            Dulce Locura — Pasión por los postres y el buen café.
+        </div>
+    </footer>
+
+</body>
+</html>
